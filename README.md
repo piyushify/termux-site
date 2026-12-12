@@ -1,3 +1,5 @@
+###Termux website's Next.js version. Was fork of the original website but the PR was rejected so now a standalone version. Made for fun only.
+
 ### Termux.dev
 
 This is the source repository for [termux.github.io](https://termux.github.io) and its custom domain [termux.dev]. The [termux.org] is redirected to [termux.dev]. The [termux.com](https://termux.com/) was previously mirrored from [termux/termux.com](https://github.com/termux/termux.com), but is now redirected to https://play.google.com/store/apps/details?id=com.termux.
