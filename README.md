@@ -1,4 +1,4 @@
-###Termux website's Next.js version. Was fork of the original website but the PR was rejected so now a standalone version. Made for fun only.
+### Termux website's Next.js version. Was fork of the original website but the PR was rejected so now a standalone version. Made for fun only.
 
 ### Termux.dev
 
